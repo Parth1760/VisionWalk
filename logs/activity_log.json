@@ -1,0 +1,1347 @@
+[
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.89,
+                "position": "left"
+            },
+            {
+                "name": "bed",
+                "confidence": 0.42,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:28:57.139774"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.83,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:27:46.015540"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.84,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:27:44.022222"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.87,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:27:42.068749"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "keyboard",
+                "confidence": 0.56,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.56,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.49,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:27:40.064693"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.7,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.69,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:27:37.939602"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.92,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:27:36.398700"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.86,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.59,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T12:27:34.454872"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.93,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.41,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:12:48.364349"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.81,
+                "position": "center"
+            },
+            {
+                "name": "person",
+                "confidence": 0.76,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:12:19.959104"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "keyboard",
+                "confidence": 0.73,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:12:18.031762"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.87,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:12:16.079231"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.87,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:12:14.012963"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.93,
+                "position": "left"
+            }
+        ],
+        "time": "2026-04-17T12:12:12.035132"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.88,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:12:10.092649"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "toilet",
+                "confidence": 0.4,
+                "position": "center"
+            },
+            {
+                "name": "book",
+                "confidence": 0.36,
+                "position": "left"
+            }
+        ],
+        "time": "2026-04-17T12:12:08.173844"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.87,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:12:06.028509"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.8,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.38,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:12:04.396655"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.36,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T12:12:01.785083"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.9,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:01:23.209221"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "keyboard",
+                "confidence": 0.72,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.71,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:01:20.852691"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.72,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.61,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.38,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:01:18.708134"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.91,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.59,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T12:01:16.906504"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.91,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:01:14.658666"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.83,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:01:12.774243"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.81,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T12:01:11.431975"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.92,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.8,
+                "position": "center"
+            },
+            {
+                "name": "person",
+                "confidence": 0.39,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:53:32.791043"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.95,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.77,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T11:53:30.933900"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.88,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.44,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T11:53:28.773788"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.95,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.91,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:53:26.954435"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.93,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.88,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T11:53:25.063317"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.97,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.8,
+                "position": "right"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.48,
+                "position": "left"
+            }
+        ],
+        "time": "2026-04-17T11:53:22.826707"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "chair",
+                "confidence": 0.92,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:53:19.751605"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "tv",
+                "confidence": 0.67,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T11:53:13.026132"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "tv",
+                "confidence": 0.48,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T11:53:10.928460"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "tv",
+                "confidence": 0.56,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T11:53:09.355340"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "tv",
+                "confidence": 0.81,
+                "position": "right"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.71,
+                "position": "right"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.51,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T11:53:06.885213"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.86,
+                "position": "center"
+            },
+            {
+                "name": "bed",
+                "confidence": 0.35,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:53:05.283907"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.96,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:53:02.933417"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "tv",
+                "confidence": 0.95,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.61,
+                "position": "center"
+            },
+            {
+                "name": "clock",
+                "confidence": 0.55,
+                "position": "left"
+            }
+        ],
+        "time": "2026-04-17T11:53:00.870659"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "tv",
+                "confidence": 0.92,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.77,
+                "position": "center"
+            },
+            {
+                "name": "clock",
+                "confidence": 0.45,
+                "position": "left"
+            }
+        ],
+        "time": "2026-04-17T11:52:59.096337"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:52:55.020474"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.92,
+                "position": "center"
+            },
+            {
+                "name": "tie",
+                "confidence": 0.4,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:52:52.976321"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.91,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:52:50.873232"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.87,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:52:49.069812"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "keyboard",
+                "confidence": 0.87,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:52:44.877424"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.61,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.45,
+                "position": "center"
+            },
+            {
+                "name": "keyboard",
+                "confidence": 0.36,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:52:42.759446"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.93,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:52:40.909110"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.89,
+                "position": "center"
+            },
+            {
+                "name": "keyboard",
+                "confidence": 0.38,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:51:54.800536"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.84,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:54.209116"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.89,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:52.375809"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.88,
+                "position": "left"
+            }
+        ],
+        "time": "2026-04-17T11:50:50.084127"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.66,
+                "position": "left"
+            },
+            {
+                "name": "person",
+                "confidence": 0.63,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.46,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:48.208810"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "refrigerator",
+                "confidence": 0.8,
+                "position": "center"
+            },
+            {
+                "name": "person",
+                "confidence": 0.64,
+                "position": "center"
+            },
+            {
+                "name": "person",
+                "confidence": 0.47,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:46.238751"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "keyboard",
+                "confidence": 0.7,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.55,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:44.166810"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "keyboard",
+                "confidence": 0.67,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.58,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.56,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:42.162975"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "keyboard",
+                "confidence": 0.67,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:40.362753"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.92,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:36.113480"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:34.161144"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:32.161418"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:30.095421"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.95,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:28.144007"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.92,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:26.157742"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.95,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:24.090745"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.92,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:22.070027"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.92,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:20.300840"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.93,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:18.130100"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.95,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:16.191853"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:14.163351"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.95,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:12.237058"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:10.144887"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.92,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:08.171030"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:06.090578"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:04.186960"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.95,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:01.977216"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:50:00.121087"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:58.196018"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:56.598262"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.9,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:54.108449"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.87,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:52.064456"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.57,
+                "position": "center"
+            },
+            {
+                "name": "keyboard",
+                "confidence": 0.38,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:49.923210"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.86,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.64,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:48.041896"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.85,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:46.060586"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.83,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:43.990821"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.44,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:41.985437"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.75,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:40.204986"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.76,
+                "position": "center"
+            },
+            {
+                "name": "keyboard",
+                "confidence": 0.46,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:38.013299"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.94,
+                "position": "center"
+            },
+            {
+                "name": "person",
+                "confidence": 0.35,
+                "position": "left"
+            }
+        ],
+        "time": "2026-04-17T11:49:36.015163"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.87,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:33.968686"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.52,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:32.023583"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "tv",
+                "confidence": 0.85,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.61,
+                "position": "center"
+            },
+            {
+                "name": "person",
+                "confidence": 0.41,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:30.041502"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "tv",
+                "confidence": 0.9,
+                "position": "center"
+            },
+            {
+                "name": "laptop",
+                "confidence": 0.83,
+                "position": "center"
+            },
+            {
+                "name": "person",
+                "confidence": 0.56,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:28.422738"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.91,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:26.029777"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.92,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:24.004843"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "person",
+                "confidence": 0.87,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:22.665635"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.83,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:13.616920"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.94,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:10.396633"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.95,
+                "position": "center"
+            }
+        ],
+        "time": "2026-04-17T11:49:08.122115"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "laptop",
+                "confidence": 0.95,
+                "position": "center"
+            },
+            {
+                "name": "tv",
+                "confidence": 0.78,
+                "position": "right"
+            },
+            {
+                "name": "person",
+                "confidence": 0.6,
+                "position": "right"
+            }
+        ],
+        "time": "2026-04-17T11:49:06.828420"
+    },
+    {
+        "type": "detect",
+        "objects": [
+            {
+                "name": "keyboard",
+                "confidence": 0.51,
+                "position": "left"
+            }
+        ],
+        "time": "2026-04-17T11:48:49.223020"
+    }
+]
